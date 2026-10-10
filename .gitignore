@@ -1,0 +1,4 @@
+# Segreti locali
+*.env
+istruzioni.md
+source/wake.sh
